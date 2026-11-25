@@ -1,0 +1,430 @@
+
+/* IMPORT ROBOTO FONT FROM GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* IMPORT MUKTA FONT FROM GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap');
+
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+
+/* NAVBAR */
+
+.nav-bar {
+    background-color: #216391;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-bar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    padding: 5px;
+}
+
+a {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    text-shadow: 1px 0.5px 4px rgba(46, 31, 31, 0.5);
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #d7eaf7;
+}
+
+/* LINE UNDER HOME AND CONTACT LINKS */
+
+#nav-border {
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 3px solid #ffffff;
+}
+
+
+/* HEADERS */
+
+h1, h2, h3 {
+    color: #0a3f63;
+    text-align: center;
+    font-family: "Mukta", sans-serif;
+    text-shadow: 1px 0.5px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+h1 {
+    font-size: 60px;
+    margin-top: 50px;
+}
+
+h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+#contact-h3 {
+    text-shadow: none;
+}
+
+
+/* HEADER TEXT ANIMATION */
+
+@keyframes color-text {
+    0% {
+        color: #b5e1ff;
+    }
+
+    100% {
+        color: #0a3f63;
+    }
+}
+
+.animated-text {
+    animation: color-text 4s;
+}
+
+
+/* BODY CONTENT */
+
+
+/* PET IMAGES */
+
+img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: none;
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.4),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* TWO-COLUMN IMAGE LAYOUT */
+
+.column {
+    float: left;
+    width: 50%;
+    padding: 10px;
+}
+
+
+/* CONTAINER */
+
+.container {
+    background-size: 100%;
+    margin: 0 10px 50px 10px;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+
+/* CLEARS FLOATING ELEMENTS */
+
+.container::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+
+/* IMAGE CONTAINER */
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    overflow: hidden;
+    margin: 0 auto 50px auto;
+}
+
+
+/* VIDEO */
+
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #216391;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+
+footer table {
+    width: 100%;
+}
+
+
+/* RESPONSIVE DESIGN FOR SMALLER SCREENS */
+
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    h3 {
+        font-size: 25px;
+    }
+
+    .column {
+        width: 100%;
+    }
+
+    .image-container {
+        max-width: 500px;
+    }
+
+    img {
+        height: 300px;
+    }
+
+    a {
+        font-size: 16px;
+    }
+
+    .nav-bar {
+        position: relative;
+    }
+
+    footer table {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .nav-bar li {
+        padding: 4px;
+    }
+
+    a {
+        font-size: 14px;
+    }
+
+    img {
+        height: 250px;
+    }
+
+}
+
+
+/*Sets the backgdround color for each pet type*/
+
+#cat{
+    background-color: #d7eaf7;
+}
+
+#dog{
+    background-color: #c3e0c5;
+}
+
+#rabbit{
+    background-color: #f7e0d7;
+}
+
+#lizard{
+    background-color: #e0d7f7;
+}
+
+#turtle{
+    background-color: #d7f7e0;
+}
+
+#fish{
+    background-color: #f7d7e0;
+}
+
+/*Sets up the properties for the overlay that appears when hovering over a pet image*/
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+}
+
+/*The :hover pseudo-class is used to change the opacity of the overlay when the user hovers over the image container*/
+.overlay:hover{
+    opacity: 0.6;
+}
+
+/*This selector targets the video on the page*/
+iframe{
+    
+    display: table;
+    max-width: 100%;
+    margin: auto;
+    border: none;
+    border-radius: 20px;
+}
+
+/*Styles the div element that contains the video*/
+#video{
+    background-color: #d7eaf7;
+    padding-top: 5px; /*Padding will add an inline space so the elements
+    don't touch the edge of the div*/
+    padding-bottom: 50px;
+}
+
+footer{
+    background-color: #216391;
+    margin-top: 50px;
+    /*Negative margins are used to make the footer span the entire width of the
+    page, even if the content is centered*/
+    margin-right: -10px;
+    margin-left: -10px;
+    bottom: 0; /*Positioning the footer at the bottom of the page*/
+}
+
+/*Styles the table elements within the footer tags*/
+table{
+    width: 100%;
+}
+
+/*FORM CSS*/
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+input{
+    border: 2px solid rgb(165, 165, 165);
+    border-radius: 2px;
+    padding: 1px;
+    margin: 10px 15px 10px 0;
+    font-size: 20px;
+    color: rgb(165, 165, 165)
+    transition color 0.3s ease-out;
+}
+
+/*The :focus pseudo-class is used to change the border color of the input field
+ when it is focused*/
+ input:focus {
+    box-sizing: border-box;
+    border: 2px solid #216391;
+    color: #216391;
+    transition: 0.3s ease-in;
+    outline: none;
+ }
+
+ /*Styles the label tag on the contact page*/
+label {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    color: #216391;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/*The type selector is used to style the textarea element for a user to write
+a message*/
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid rgb(165, 165, 165);
+    border-radius: 5px;
+    background-color: #f7f7f7;
+    color: rgb(165, 165, 165);
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    resize: both;
+    transition: color 0.3s ease-out;
+}
+
+/*Applies different styling to the textarea when users trigger the 
+:focus pseudo-class by clicking on it*/
+textarea:focus {
+    border: 2px solid #216391;
+    color: #216391;
+    transition: 0.3s ease-in;
+    outline: none;
+}
+
+input[type="submit"] {
+    background-color: #216391;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    padding: 10px 20px;
+    margin-right: 10px;
+    transform: scale(1.2);
+    cursor: pointer;
+    float: right;
+}
+
+/*Changes the background color of the submit button when the user hovers over it*/
+input[type="submit"]:hover {
+    background-color: #0a3f63;
+    transition: 0.3s ease-in;
+}
