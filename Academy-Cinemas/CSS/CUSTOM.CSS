@@ -1,0 +1,397 @@
+
+/* ==============================
+   GENERAL SETTINGS
+================================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Oswald', sans-serif;
+}
+
+
+/* ==============================
+   NAVBAR
+================================ */
+.navbar {
+    background-color: #a00000;
+    padding: 20px 30px;
+}
+
+.navbar-brand {
+    color: #ffcc00;
+    font-size: 32px;
+    font-weight: 700;
+    margin-right: 30px;
+}
+
+.navbar-brand:hover {
+    color: #ffffff;
+}
+
+.navbar-nav .nav-link {
+    color: #ffcc00;
+    font-size: 25px;
+    font-weight: 700;
+    margin-left: 25px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: white;
+}
+
+.navbar-toggler {
+    border-color: #ffcc00;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* ==============================
+   HERO SECTION
+================================ */
+.hero {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 110px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-title {
+    text-align: center;
+    color: #ffcc00;
+    text-shadow: 5px 5px 3px #333333;
+    transform: rotate(-8deg);
+}
+
+.hero-title h1 {
+    font-family: 'Yellowtail', cursive;
+    font-size: clamp(75px, 12vw, 160px);
+    line-height: 0.9;
+    margin: 0;
+}
+
+
+/* ==============================
+   NOW PLAYING SECTION
+================================ */
+.movies-section {
+    background-color: #171717;
+    padding: 60px 20px;
+    color: white;
+    text-align: center;
+}
+
+.movies-section h2 {
+    color: #ffcc00;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+
+/* ==============================
+   MOVIE CARDS
+================================ */
+.movie-card {
+    background-color: #292929;
+    border: 2px solid #a00000;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+}
+
+.movie-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.movie-info h3 {
+    color: #ffcc00;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.movie-info p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   MOVIE SHOWTIMES
+================================ */
+.showtimes {
+    margin-top: 20px;
+    border-top: 1px solid #777;
+    padding-top: 15px;
+}
+
+.showtimes h4 {
+    color: #ffcc00;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.showtimes a {
+    display: inline-block;
+    background-color: #a00000;
+    color: #ffcc00;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.showtimes a:hover {
+    background-color: #ffcc00;
+    color: #a00000;
+}
+
+
+/* ==============================
+   TICKETS SECTION
+================================ */
+.tickets-section {
+    background-color: #242424;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tickets-section h2,
+.contact-section h2 {
+    color: #ffcc00;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.ticket-box {
+    background-color: #171717;
+    border: 2px solid #a00000;
+    padding: 35px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.ticket-box h3 {
+    color: #ffcc00;
+}
+
+.ticket-button,
+.send-button {
+    display: inline-block;
+    background-color: #a00000;
+    color: #ffcc00;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.ticket-button:hover,
+.send-button:hover {
+    background-color: #ffcc00;
+    color: #a00000;
+}
+
+
+/* ==============================
+   CONTACT SECTION
+================================ */
+.contact-section {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-form {
+    background-color: #292929;
+    padding: 30px;
+    border: 2px solid #a00000;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.send-button {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* ==============================
+   FOOTER
+================================ */
+.footer {
+    background-color: #850000;
+    color: #ffcc00;
+    text-align: center;
+    padding: 35px 15px 15px;
+}
+
+.footer-links {
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 20px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+/* FOOTER LOGO */
+.footer-logo {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.footer-logo h2 {
+    font-family: 'Yellowtail', cursive;
+    font-size: 45px;
+    color: #ffcc00;
+    text-shadow: 2px 2px 3px black;
+}
+
+.footer-logo p {
+    font-size: 14px;
+}
+
+
+/* COPYRIGHT */
+.copyright {
+    border-top: 1px solid #ffcc00;
+    padding-top: 15px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+/* TABLETS AND MOBILE */
+@media (max-width: 991px) {
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        font-size: 21px;
+    }
+
+    .hero-title h1 {
+        font-size: 75px;
+    }
+}
+
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .navbar-brand {
+        font-size: 25px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero-title h1 {
+        font-size: 65px;
+    }
+
+    .movies-section h2,
+    .tickets-section h2,
+    .contact-section h2 {
+        font-size: 32px;
+    }
+
+    .movie-image {
+        height: 300px;
+    }
+
+    .footer-links a {
+        display: block;
+        margin: 12px;
+    }
+
+    .footer-logo h2 {
+        font-size: 35px;
+    }
+
+    .ticket-box {
+        padding: 20px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+/* Curtain background across the entire website */
+body {
+    background-image: url("../images/theater-curtains.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Make all sections transparent so the curtain remains visible */
+#movies,
+#tickets,
+#contact {
+    background: transparent;
+}
+
+/* Give movie cards a dark background so the text stays readable */
+.movie-card,
+.card {
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+}
