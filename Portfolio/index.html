@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <a href="#home" class="logo">My Portfolio</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#github">GitHub</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+
+        <!-- VIDEO BACKGROUND -->
+        <video autoplay muted loop playsinline
+               class="background-video"
+               aria-hidden="true">
+
+            <source src="coding-background.mp4" type="video/mp4">
+
+            Your browser does not support HTML5 video.
+
+        </video>
+
+        <!-- DARK VIDEO OVERLAY -->
+        <div class="video-overlay"></div>
+
+        <!-- HOME CONTENT -->
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY WEBSITE</p>
+
+            <h1>Hello, I'm <span>Harpreet Singh</span></h1>
+
+            <h2>Aspiring Software Developer</h2>
+
+            <p>
+                "The computer programmer is a creator of universes for which
+                he alone is the lawgiver. No playwright, no stage director,
+                no emperor, however powerful, has ever exercised such
+                absolute authority to arrange a stage or field of battle
+                and to command such unswervingly dutiful actors or troops."
+                <br>
+                - Joseph Weizenbaum
+            </p>
+
+            <p>
+                My name is Harpreet Singh. Welcome to my portfolio website.
+                On it, I will tell you about my background and experience.
+            </p>
+
+            <p>
+                Thank you for stopping by and enjoy!
+            </p>
+
+            <a href="#about" class="main-button">
+                Learn More About Me
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="content-section">
+
+        <div class="section-text">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a software developer who loves to code! As a father
+                of two, I enjoy time with my family and traveling.
+            </p>
+
+            <p>
+                I am a graduate of The Tech Academy’s Software Developer
+                Boot Camp, and trained and experienced in the following
+                web and programming languages: HTML, CSS, JavaScript,
+                SQL, C# and more.
+            </p>
+
+            <p>
+                I am a full-stack developer and would love to work with
+                you on your project. Contact me below!
+            </p>
+
+        </div>
+
+        <div class="section-image">
+            <img src="images/Aboutme.jpg" alt="About Me">
+        </div>
+
+    </section>
+
+    <!-- GITHUB SECTION -->
+    <section id="github" class="content-section reverse">
+
+        <div class="section-text">
+
+            <h2>GitHub Projects</h2>
+
+            <p>
+                Explore my projects and coding practice on GitHub.
+            </p>
+
+            <a href="https://github.com/LakhianTech/HTML-and-CSS-Projects"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="main-button">
+                View My GitHub
+            </a>
+
+        </div>
+
+        <div class="section-image">
+            <img src="images/Projects.jpg" alt="GitHub Projects">
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="content-section">
+
+        <div class="section-text">
+
+            <h2>Contact Me</h2>
+
+            <p>
+                Have a question or want to work together?
+                Send me a message using the form.
+            </p>
+
+            <form class="contact-form"
+                  action="mailto:h.lakhiann@gmail.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <input type="text"
+                       name="Name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       name="Email"
+                       placeholder="Your Email"
+                       required>
+
+                <textarea name="Message"
+                          rows="6"
+                          placeholder="Write your message..."
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+        <div class="section-image">
+            <img src="images/Contact.jpg" alt="Contact Me">
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Harpreet Singh | Project Portfolio</p>
+    </footer>
+
+</body>
+</html>
